@@ -1,0 +1,16 @@
+{
+  "name": "Factory sort",
+  "revisionLabel": "Add return to main menu option in pause menu",
+  "description": "",
+  "mode": "Universal",
+  "exportDate": "2026-06-28T19:43:52.679Z",
+  "rosebudBuiltInSplash": {
+    "present": true,
+    "version": 1
+  },
+  "assetCount": 78,
+  "assetTypes": [
+    "image",
+    "audio"
+  ]
+}
